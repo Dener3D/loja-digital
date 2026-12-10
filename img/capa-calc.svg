@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#7c1f1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="724" cy="56" r="110" fill="#ffffff" opacity=".06"/>
+  <circle cx="56" cy="404" r="86" fill="#ffffff" opacity=".05"/>
+  <!-- price tag -->
+  <g transform="rotate(-8 220 190)">
+    <path d="M110,96 L268,96 Q292,96 292,120 L292,238 Q292,254 278,266 L196,338 Q182,350 168,338 L96,266 Q84,254 96,240 L96,120 Q96,96 110,96 Z" fill="#ffffff" transform="translate(24,6) scale(.92)"/>
+    <circle cx="150" cy="140" r="13" fill="#ff6b6b"/>
+    <text x="196" y="216" fill="#7c1f1f" font-size="44" font-weight="bold" text-anchor="middle">%</text>
+    <text x="196" y="256" fill="#5a6a80" font-size="14" text-anchor="middle">taxas por dentro</text>
+  </g>
+  <!-- result card -->
+  <g>
+    <rect x="392" y="92" width="330" height="248" rx="14" fill="#1d1214" opacity=".92"/>
+    <text x="418" y="130" fill="#ffb3b3" font-size="14">EXEMPLO REAL — CAPINHA</text>
+    <text x="418" y="160" fill="#ffffff" font-size="16">Preço de venda</text>
+    <text x="696" y="160" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="end">R$ 29,90</text>
+    <text x="418" y="196" fill="#ffffff" font-size="16">Taxas + custos</text>
+    <text x="696" y="196" fill="#ff8787" font-size="16" font-weight="bold" text-anchor="end">− R$ 10,48</text>
+    <rect x="418" y="216" width="278" height="1.5" fill="#4a2b2e"/>
+    <text x="418" y="252" fill="#ffffff" font-size="17" font-weight="bold">Sobra para você</text>
+    <text x="696" y="252" fill="#2ec4b6" font-size="21" font-weight="bold" text-anchor="end">R$ 19,42</text>
+    <rect x="418" y="272" width="278" height="34" rx="17" fill="#123c31"/>
+    <rect x="418" y="272" width="92" height="34" rx="17" fill="#2ec4b6"/>
+    <text x="696" y="294" fill="#a7e8d5" font-size="13" text-anchor="end">margem de 33,2%</text>
+  </g>
+  <!-- coins -->
+  <g>
+    <circle cx="150" cy="330" r="30" fill="#ffb703"/><text x="150" y="341" fill="#7a4a00" font-size="19" font-weight="bold" text-anchor="middle">R$</text>
+    <circle cx="216" cy="352" r="22" fill="#ffd166"/><text x="216" y="361" fill="#7a4a00" font-size="14" font-weight="bold" text-anchor="middle">R$</text>
+  </g>
+  <text x="84" y="428" fill="#ffffff" font-size="21" font-weight="bold">Calculadora de Taxas</text>
+  <text x="440" y="428" fill="#ffe0e0" font-size="15">sua margem real, por produto</text>
+</svg>

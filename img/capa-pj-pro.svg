@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8338ec"/><stop offset="1" stop-color="#3d1478"/>
+    </linearGradient>
+    <linearGradient id="up" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffb703" stop-opacity="0"/><stop offset="1" stop-color="#ffb703" stop-opacity=".45"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="712" cy="52" r="120" fill="#ffffff" opacity=".06"/>
+  <circle cx="60" cy="410" r="90" fill="#ffffff" opacity=".05"/>
+  <!-- dashboard window -->
+  <g>
+    <rect x="90" y="86" width="470" height="300" rx="14" fill="#141a26"/>
+    <rect x="90" y="86" width="470" height="42" rx="14" fill="#1f2839"/>
+    <circle cx="116" cy="107" r="6" fill="#ff6b6b"/><circle cx="138" cy="107" r="6" fill="#ffb703"/><circle cx="160" cy="107" r="6" fill="#2ec4b6"/>
+    <rect x="112" y="146" width="120" height="52" rx="8" fill="#1f2839"/>
+    <rect x="246" y="146" width="120" height="52" rx="8" fill="#1f2839"/>
+    <rect x="380" y="146" width="120" height="52" rx="8" fill="#1f2839"/>
+    <text x="126" y="170" fill="#9fb0c3" font-size="13">RECEITA</text>
+    <text x="126" y="192" fill="#2ec4b6" font-size="19" font-weight="bold">R$ 6.500</text>
+    <text x="260" y="170" fill="#9fb0c3" font-size="13">A RECEBER</text>
+    <text x="260" y="192" fill="#ffb703" font-size="19" font-weight="bold">R$ 6.700</text>
+    <text x="394" y="170" fill="#9fb0c3" font-size="13">SALDO</text>
+    <text x="394" y="192" fill="#ffffff" font-size="19" font-weight="bold">R$ 5.620</text>
+    <path d="M112,352 L200,318 L288,330 L376,272 L452,238 L528,196 L528,366 L112,366 Z" fill="url(#up)"/>
+    <polyline points="112,352 200,318 288,330 376,272 452,238 528,196" fill="none" stroke="#ffb703" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="376" cy="272" r="7" fill="#ffb703"/><circle cx="528" cy="196" r="7" fill="#ffb703"/>
+  </g>
+  <!-- floating calendar card -->
+  <g>
+    <rect x="586" y="120" width="140" height="128" rx="12" fill="#ffffff"/>
+    <rect x="586" y="120" width="140" height="34" rx="12" fill="#fb8500"/>
+    <text x="656" y="144" fill="#ffffff" font-size="16" font-weight="bold" text-anchor="middle">12 MESES</text>
+    <g fill="#d5dde8">
+      <rect x="602" y="168" width="24" height="18" rx="4"/><rect x="634" y="168" width="24" height="18" rx="4"/><rect x="666" y="168" width="24" height="18" rx="4"/><rect x="698" y="168" width="24" height="18" rx="4"/>
+      <rect x="602" y="194" width="24" height="18" rx="4"/><rect x="634" y="194" width="24" height="18" rx="4"/><rect x="666" y="194" width="24" height="18" rx="4"/>
+    </g>
+    <rect x="698" y="194" width="24" height="18" rx="4" fill="#2ec4b6"/>
+    <text x="656" y="238" fill="#5a6a80" font-size="12" text-anchor="middle">projeção anual</text>
+  </g>
+  <!-- floating coin -->
+  <g>
+    <circle cx="640" cy="316" r="44" fill="#ffb703"/>
+    <circle cx="640" cy="316" r="35" fill="none" stroke="#fb8500" stroke-width="3"/>
+    <text x="640" y="330" fill="#7a4a00" font-size="30" font-weight="bold" text-anchor="middle">R$</text>
+  </g>
+  <text x="90" y="428" fill="#ffffff" font-size="21" font-weight="bold">Kit PJ de Serviços PRO</text>
+  <text x="560" y="428" fill="#e6d9ff" font-size="15">planilha completa + simulador</text>
+</svg>
