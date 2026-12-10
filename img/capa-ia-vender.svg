@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#25d366"/><stop offset="1" stop-color="#075e54"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="48" r="110" fill="#fff" opacity=".07"/><circle cx="52" cy="408" r="86" fill="#fff" opacity=".05"/>
+  <g>
+    <rect x="92" y="84" width="330" height="86" rx="20" fill="#ffffff"/>
+    <path d="M130,170 l0,26 l26,-26 z" fill="#ffffff"/>
+    <text x="118" y="120" fill="#33414f" font-size="16">Cliente: "Qual o valor?"</text>
+    <text x="118" y="148" fill="#7a8a99" font-size="14">digitando...</text>
+    <rect x="180" y="196" width="360" height="104" rx="20" fill="#dcf8c6"/>
+    <path d="M512,300 l0,26 l-26,-26 z" fill="#dcf8c6"/>
+    <text x="206" y="232" fill="#1f2c34" font-size="16" font-weight="bold">Resposta pronta em segundos:</text>
+    <text x="206" y="260" fill="#33414f" font-size="15">"Oi! O kit completo sai por..."</text>
+    <text x="206" y="286" fill="#33414f" font-size="15">+ quebra de objeção + CTA</text>
+  </g>
+  <g>
+    <circle cx="622" cy="150" r="52" fill="#8338ec"/>
+    <path d="M622,116 l9,22 l22,9 l-22,9 l-9,22 l-9,-22 l-22,-9 l22,-9 z" fill="#fff"/>
+    <circle cx="664" cy="112" r="7" fill="#ffd166"/><circle cx="580" cy="196" r="6" fill="#ffd166"/>
+    <rect x="540" y="238" width="196" height="118" rx="14" fill="#0b3d35" opacity=".85"/>
+    <text x="560" y="272" fill="#fff" font-size="15" font-weight="bold">100+ prompts</text>
+    <text x="560" y="298" fill="#bfe9dd" font-size="13">atendimento · objeções</text>
+    <text x="560" y="320" fill="#bfe9dd" font-size="13">legendas · follow-up</text>
+    <text x="560" y="342" fill="#bfe9dd" font-size="13">pós-venda · avaliações</text>
+  </g>
+  <text x="84" y="428" fill="#fff" font-size="21" font-weight="bold">IA para Vender</text>
+  <text x="430" y="428" fill="#d2f5e3" font-size="15">prompts prontos p/ WhatsApp e Instagram</text>
+</svg>
