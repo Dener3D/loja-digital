@@ -1,0 +1,63 @@
+:root{
+  --bg:#0e1116; --surface:#171c24; --surface2:#1e2530; --text:#eef2f7; --muted:#9fb0c3;
+  --accent:#ffb703; --accent2:#fb8500; --green:#2ec4b6; --border:#2a3342;
+  --pj:#3a86ff; --pro:#8338ec; --mei:#06d6a0; --calc:#ff6b6b;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;border-bottom:1px solid var(--border)}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.3px}
+.logo span{color:var(--accent)}
+header nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:.95rem}
+header nav a:hover{color:var(--text)}
+.hero{padding:56px 0 30px;text-align:center}
+.hero h1{font-size:2.3rem;line-height:1.2;max-width:720px;margin:0 auto 14px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:var(--muted);max-width:620px;margin:0 auto;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;padding:36px 0}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cover{height:150px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;color:#fff}
+.cover .tag{font-size:.72rem;text-transform:uppercase;letter-spacing:1.6px;opacity:.85}
+.cover .name{font-size:1.35rem;font-weight:800;line-height:1.25;margin-top:6px}
+.cover-pj{background:linear-gradient(135deg,#3a86ff,#274b8f)}
+.cover-pro{background:linear-gradient(135deg,#8338ec,#4a1d96)}
+.cover-mei{background:linear-gradient(135deg,#06d6a0,#057a5c)}
+.cover-calc{background:linear-gradient(135deg,#ff6b6b,#a83232)}
+.card .body{padding:18px;display:flex;flex-direction:column;flex:1}
+.card .body p{color:var(--muted);font-size:.95rem;flex:1}
+.price{font-size:1.5rem;font-weight:800;margin:14px 0 4px}
+.price small{font-size:.8rem;color:var(--muted);font-weight:400}
+.btn{display:block;text-align:center;background:var(--accent);color:#1a1206;font-weight:800;text-decoration:none;padding:13px 18px;border-radius:10px;margin-top:12px}
+.btn:hover{background:var(--accent2);color:#fff}
+.btn.ghost{background:transparent;border:1px solid var(--border);color:var(--text)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:10px 0 46px}
+.trust div{background:var(--surface2);border:1px solid var(--border);border-radius:12px;padding:18px}
+.trust h3{font-size:1rem;margin-bottom:6px}
+.trust p{color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--border);padding:26px 0 40px;color:var(--muted);font-size:.88rem;text-align:center}
+footer a{color:var(--accent);text-decoration:none}
+/* product page */
+.phero{padding:48px 0 8px;text-align:center}
+.phero .cover{max-width:560px;margin:0 auto 24px;height:210px;border-radius:16px}
+.phero h1{font-size:2rem;line-height:1.25;max-width:760px;margin:0 auto 12px}
+.phero p.sub{color:var(--muted);max-width:640px;margin:0 auto}
+.phero .price{font-size:2rem}
+.cta{max-width:420px;margin:18px auto 8px}
+.note{color:var(--muted);font-size:.85rem;text-align:center}
+section.block{padding:34px 0 6px}
+section.block h2{font-size:1.45rem;margin-bottom:14px}
+section.block p, section.block li{color:var(--muted)}
+section.block ul{padding-left:20px}
+section.block li{margin-bottom:7px}
+section.block li b, section.block p b{color:var(--text)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px}
+.panel h3{margin-bottom:10px}
+.faq div{border-bottom:1px solid var(--border);padding:14px 0}
+.faq h3{font-size:1rem;margin-bottom:5px}
+.faq p{color:var(--muted);font-size:.95rem}
+.final{padding:40px 0 54px;text-align:center}
+@media(max-width:560px){.hero h1{font-size:1.7rem}.phero h1{font-size:1.55rem}}
