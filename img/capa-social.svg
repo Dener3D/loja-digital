@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f72585"/><stop offset="1" stop-color="#3a0ca3"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="716" cy="56" r="108" fill="#fff" opacity=".07"/><circle cx="56" cy="402" r="84" fill="#fff" opacity=".05"/>
+  <g>
+    <rect x="120" y="66" width="216" height="300" rx="26" fill="#14101f"/>
+    <rect x="136" y="96" width="184" height="150" rx="12" fill="#2a2140"/>
+    <circle cx="228" cy="150" r="30" fill="#f72585"/>
+    <path d="M218,134 l26,16 l-26,16 z" fill="#fff"/>
+    <rect x="152" y="206" width="120" height="10" rx="5" fill="#574b7a"/>
+    <rect x="152" y="224" width="88" height="10" rx="5" fill="#574b7a"/>
+    <g>
+      <path d="M160,286 c-8,-12 12,-22 20,-8 c8,-14 28,-4 20,8 c-6,10 -20,16 -20,16 c0,0 -14,-6 -20,-16z" fill="#ef476f"/>
+      <circle cx="228" cy="288" r="11" fill="none" stroke="#ffd166" stroke-width="4"/>
+      <rect x="262" y="278" width="44" height="18" rx="9" fill="#4cc9f0"/>
+    </g>
+    <rect x="196" y="76" width="64" height="10" rx="5" fill="#2a2140"/>
+  </g>
+  <g>
+    <rect x="392" y="86" width="320" height="248" rx="14" fill="#ffffff"/>
+    <rect x="392" y="86" width="320" height="38" rx="14" fill="#3a0ca3"/>
+    <text x="412" y="111" fill="#fff" font-size="14" font-weight="bold">CALENDÁRIO — 30 DIAS</text>
+    <g>
+      <g fill="#f72585"><rect x="412" y="140" width="34" height="30" rx="7"/><rect x="454" y="140" width="34" height="30" rx="7" opacity=".55"/><rect x="496" y="140" width="34" height="30" rx="7" opacity=".3"/><rect x="538" y="140" width="34" height="30" rx="7" opacity=".55"/><rect x="580" y="140" width="34" height="30" rx="7" opacity=".3"/><rect x="622" y="140" width="34" height="30" rx="7" opacity=".55"/></g>
+      <g fill="#7209b7"><rect x="412" y="180" width="34" height="30" rx="7" opacity=".4"/><rect x="454" y="180" width="34" height="30" rx="7" opacity=".75"/><rect x="496" y="180" width="34" height="30" rx="7" opacity=".4"/><rect x="538" y="180" width="34" height="30" rx="7" opacity=".75"/><rect x="580" y="180" width="34" height="30" rx="7" opacity=".4"/><rect x="622" y="180" width="34" height="30" rx="7" opacity=".75"/></g>
+      <g fill="#4cc9f0"><rect x="412" y="220" width="34" height="30" rx="7" opacity=".55"/><rect x="454" y="220" width="34" height="30" rx="7" opacity=".3"/><rect x="496" y="220" width="34" height="30" rx="7" opacity=".55"/><rect x="538" y="220" width="34" height="30" rx="7" opacity=".3"/><rect x="580" y="220" width="34" height="30" rx="7" opacity=".55"/><rect x="622" y="220" width="34" height="30" rx="7"/></g>
+    </g>
+    <g font-size="13" fill="#33414f">
+      <text x="412" y="282">30 roteiros de stories/reels</text>
+      <text x="412" y="308">60 legendas-modelo + banco de CTAs</text>
+    </g>
+  </g>
+  <text x="84" y="428" fill="#fff" font-size="21" font-weight="bold">Social Media Pronto</text>
+  <text x="470" y="428" fill="#ffe0ef" font-size="15">30 dias de conteúdo</text>
+</svg>
