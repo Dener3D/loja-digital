@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef476f"/><stop offset="1" stop-color="#5c1031"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="720" cy="52" r="108" fill="#fff" opacity=".06"/><circle cx="54" cy="404" r="84" fill="#fff" opacity=".05"/>
+  <g>
+    <text x="96" y="118" fill="#ffc2d1" font-size="14">SUAS DÍVIDAS, MÊS A MÊS</text>
+    <g>
+      <rect x="96" y="140" width="330" height="30" rx="8" fill="#ffd166"/><text x="110" y="161" fill="#5c3d00" font-size="13" font-weight="bold">mês 1 — R$ 4.200</text>
+      <rect x="96" y="182" width="262" height="30" rx="8" fill="#ffb703"/><text x="110" y="203" fill="#5c3d00" font-size="13" font-weight="bold">mês 2 — R$ 3.300</text>
+      <rect x="96" y="224" width="196" height="30" rx="8" fill="#f4845f"/><text x="110" y="245" fill="#fff" font-size="13" font-weight="bold">mês 3 — R$ 2.400</text>
+      <rect x="96" y="266" width="128" height="30" rx="8" fill="#e56b6f"/><text x="110" y="287" fill="#fff" font-size="13" font-weight="bold">mês 4 — R$ 1.500</text>
+      <rect x="96" y="308" width="66" height="30" rx="8" fill="#2ec4b6"/><text x="110" y="329" fill="#06302a" font-size="13" font-weight="bold">R$ 0</text>
+    </g>
+  </g>
+  <g>
+    <rect x="486" y="110" width="228" height="196" rx="16" fill="#ffffff"/>
+    <text x="512" y="146" fill="#5c1031" font-size="15" font-weight="bold">PLANO DE ATAQUE</text>
+    <g font-size="13.5" fill="#33414f">
+      <text x="512" y="178">1. Mapeie cada dívida</text>
+      <text x="512" y="206">2. Ataque o maior juro</text>
+      <text x="512" y="234">3. Orçamento que cabe</text>
+      <text x="512" y="262">4. Reserva do zero</text>
+    </g>
+    <rect x="512" y="276" width="176" height="8" rx="4" fill="#e8eef4"/>
+    <path d="M700,120 l14,14 m0,-14 l-14,14" stroke="#2ec4b6" stroke-width="0" fill="none"/>
+    <path d="M688,128 l10,10 l20,-22" stroke="#2ec4b6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-176,128)"/>
+  </g>
+  <path d="M470,356 q60,-44 128,-30" stroke="#2ec4b6" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M598,326 l-16,2 l10,13" fill="#2ec4b6"/>
+  <text x="84" y="428" fill="#fff" font-size="21" font-weight="bold">Sair do Vermelho</text>
+  <text x="440" y="428" fill="#ffe0e9" font-size="15">finanças pessoais, sem sermão</text>
+</svg>
