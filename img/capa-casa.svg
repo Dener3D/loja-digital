@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, Arial, sans-serif">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4a261"/><stop offset="1" stop-color="#9c6644"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="722" cy="404" r="102" fill="#fff" opacity=".07"/><circle cx="58" cy="50" r="80" fill="#fff" opacity=".05"/>
+  <g>
+    <path d="M120,210 L268,104 L416,210" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="160" y="206" width="216" height="150" rx="10" fill="#fff8f0"/>
+    <rect x="238" y="272" width="60" height="84" rx="8" fill="#e76f51"/>
+    <rect x="182" y="230" width="44" height="40" rx="6" fill="#a8dadc"/>
+    <rect x="312" y="230" width="44" height="40" rx="6" fill="#a8dadc"/>
+    <path d="M196,150 q10,-16 24,-6 q16,-8 22,8 q10,4 4,14 q-4,8 -16,6 l-28,-4 q-12,-2 -10,-12 q0,-6 4,-6z" fill="#fff" opacity=".8"/>
+  </g>
+  <g>
+    <rect x="462" y="92" width="258" height="272" rx="14" fill="#ffffff"/>
+    <rect x="462" y="92" width="258" height="40" rx="14" fill="#264653"/>
+    <text x="482" y="118" fill="#fff" font-size="15" font-weight="bold">ROTINA DA CASA</text>
+    <g font-size="14" fill="#33414f">
+      <text x="482" y="162">Limpeza por cômodo</text>
+      <text x="482" y="198">Cardápio da semana</text>
+      <text x="482" y="234">Lista de compras</text>
+      <text x="482" y="270">Manutenções e trocas</text>
+      <text x="482" y="306">Destralhe em 7 dias</text>
+    </g>
+    <g stroke="#2a9d8f" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M688,150 l7,7 l13,-14"/><path d="M688,186 l7,7 l13,-14"/><path d="M688,222 l7,7 l13,-14"/><path d="M688,258 l7,7 l13,-14"/>
+    </g>
+    <rect x="482" y="322" width="218" height="24" rx="12" fill="#e9f5ec"/>
+    <text x="591" y="339" fill="#1d6a4f" font-size="12.5" text-anchor="middle">casa funcionando, sem perfeição</text>
+  </g>
+  <text x="84" y="428" fill="#fff" font-size="21" font-weight="bold">Casa em Ordem</text>
+  <text x="420" y="428" fill="#fdf0e2" font-size="15">planner completo da casa</text>
+</svg>
